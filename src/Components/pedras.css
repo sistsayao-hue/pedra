@@ -48,6 +48,16 @@ height:30vh;
 object-fit: contain;
 }
 
+.calcita:hover {
+    transform: scale(3);
+}
+
+.calcita:active {
+    transform: scale(1);
+}
+
+
+
 .colecao{
  margin-left: 20%;   
 margin-top:5%;
